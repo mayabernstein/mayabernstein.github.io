@@ -13,15 +13,46 @@ Notes: For the interactive dashboard, I should explain enough so my public audie
 I am thinking about featuring the interactive dashboard first and looking more closely (increasing the scope) into the data being shown. 
 First, let's present the interactive dashboard and then run the jekyll webpage to see how it works. 
 
+Data: Main dataset
+For contextual datasets: Link them in the webpage
 
 # **Jekyll Webpage Assignment Description**
-For this assignment, I will be practicing utilizing the visualization techniques I learned in this class to then export to my Jekyll webpage. The requirement of this assignment is to create two visualizations, where at least one contains some interactivity. For this homework, I have chosen a dataset that contains weather-related measures across all U.S. states. I will go more into depth of what I learned from each of the two visualizations I have created. 
+[Description placeholder - Introduce the story]
 
-## Dashboard
+# Explanatory Data of main dataset
+## Bar Charts - Placeholder Title
+### Subtitle
+<vegachart schema-url="{{ site.baseurl }}/assets/json/dist_statuses.json" style="width: 100%"></vegachart>
+
+### Subtitle
+<vegachart schema-url="{{ site.baseurl }}/assets/json/dist_types.json" style="width: 100%"></vegachart>
+
+### Subtitle
+<vegachart schema-url="{{ site.baseurl }}/assets/json/dist_counties.json" style="width: 100%"></vegachart>
+
+## Timely Data (changes over time)
+<vegachart schema-url="{{ site.baseurl }}/assets/json/licenses_line_chart.json" style="width: 100%"></vegachart>
+
+### Subtitle (Interative Line Chart for Statuses & Counties)
+<vegachart schema-url="{{ site.baseurl }}/assets/json/status_line_chart.json" style="width: 100%"></vegachart>
+
+<vegachart schema-url="{{ site.baseurl }}/assets/json/county_line_chart.json" style="width: 100%"></vegachart>
+
+## Extra Contextual Information that our main dataset does not contain (this being demographic info on counties & wages)
+### Subtitle (Population Trends by Illinois County)
+<vegachart schema-url="{{ site.baseurl }}/assets/json/population_county_chart.json" style="width: 100%"></vegachart>
+
+#### Sub-Subtitle (Gender Population Dist. Across Counties)
+<vegachart schema-url="{{ site.baseurl }}/assets/json/demographics_county_chart.json" style="width: 100%"></vegachart>
+
+### Subtitle (Average Weekly Wages Over Time in Illinois)
+<vegachart schema-url="{{ site.baseurl }}/assets/json/wages_county_chart.json" style="width: 100%"></vegachart>
+
+## Central Interactive Dashboard - Placeholder Title
 
 <vegachart schema-url="{{ site.baseurl }}/assets/json/licensing_dashboard.json" style="width: 100%"></vegachart>
 
-<!-- these are written in a combo of html and liquid --> 
+<!-- these are written in a combo of html and liquid -->
 
 <div class="left">
 {% include elements/button.html link="https://raw.githubusercontent.com/UIUC-iSchool-DataViz/is445_data/main/bfro_reports_fall2022.csv" text="The Data" %}
