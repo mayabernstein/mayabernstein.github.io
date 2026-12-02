@@ -24,11 +24,11 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="IS445 Final Project">
-  <meta property="og:description" content="This webpage features two interactive data visualizations using techniques learned through this course, along with practicing how to publish them on the web ...">
+  <meta property="og:description" content="This webpage explores Illinois professional licensing records through interactive data visualizations, examining how records are distributed across counties,...">
   <meta property="og:image" content="assets/pngs/line_chart_cover.png">
 
   <title>IS445 Final Project</title>
-  <meta name="description" content="This webpage features two interactive data visualizations using techniques learned through this course, along with practicing how to publish them on the web ...">
+  <meta name="description" content="This webpage explores Illinois professional licensing records through interactive data visualizations, examining how records are distributed across counties,...">
 
   <link rel="shortcut icon" type="image/x-icon" href="/assets/favicon.ico">
 
@@ -73,59 +73,140 @@
 
 </nav>
     <div class="col-lg-10 mx-auto mt-5 markdown-body">
-  <p>Notes: For the interactive dashboard, I should explain enough so my public audience will understand (if too technical, it is more difficult to understand)
-I am thinking about featuring the interactive dashboard first and looking more closely (increasing the scope) into the data being shown. 
-First, let’s present the interactive dashboard and then run the jekyll webpage to see how it works.</p>
+  <h1 id="a-closer-look-at-professional-licensing-across-illinois"><strong>A Closer Look at Professional Licensing Across Illinois</strong></h1>
+<p><em>By Maya Bernstein</em></p>
 
-<p>Data: Main dataset
-For contextual datasets: Link them in the webpage</p>
+<p>Professional licensing plays an important role in protecting the public by establishing qualifications that individuals must meet before practicing certain occupations. These requirements help ensure that licensed professionals have obtained and demonstrated the necessary knowledge and qualifications that it takes to perform their professional responsibilities. By regulating who is authorized to practice, licensing helps maintain professional standards and reduce potential risks to the general public.</p>
 
-<h1 id="jekyll-webpage-assignment-description"><strong>Jekyll Webpage Assignment Description</strong></h1>
-<p>[Description placeholder - Introduce the story]</p>
+<p>By taking a closer look at Illinois, we will have the opportunity to better understand how professional licensing records are distributed across the state. In particular, examining differences across counties and license types can reveal patterns in how licensing records are represented throughout Illinois. This project focuses on the five counties with the highest number of records in the dataset: Cook, DuPage, Lake, Will, and Kane counties.</p>
 
-<h1 id="explanatory-data-of-main-dataset">Explanatory Data of main dataset</h1>
-<h2 id="bar-charts---placeholder-title">Bar Charts - Placeholder Title</h2>
-<h3 id="subtitle">Subtitle</h3>
-<vegachart schema-url="/assets/json/dist_statuses.json" style="width: 100%"></vegachart>
+<p>Through interactive visualizations, viewers can also have the opportunity to explore how licensing records are distributed across these 5 counties, the different types of professional licenses represented, and the statuses associated with these records. Additional population and wage data provide further context into how these counties differ beyond their licensing records.</p>
 
-<h3 id="subtitle-1">Subtitle</h3>
+<h2 id="explore-illinois-professional-licensing-records">Explore Illinois Professional Licensing Records</h2>
+
+<p>Let’s start with exploring the interactive dashboard below, so we can investigate how professional licensing records are distributed across different license types and counties in Illinois.</p>
+
+<p>On the left side of the dashboard is a heatmap, which displays the number of license records for each combination of county and license type. Each cell represents a specific pairing of the two categories. The color intensity helps distinguish combinations with relatively more or fewer records. To begin exploring, select any cell corresponding to a county and license type.</p>
+
+<vegachart schema-url="/assets/json/licensing_dashboard.json" style="width: 100%"></vegachart>
+
+<p>Once you have selected a cell, a bar chart on the right will update to display the distribution of license statuses for the particular combination. In other words, it shows how the records are categorized by their recorded status within the selected county and license type. This allows readers to compare the status distributions across different combinations and explore how the representation of license statuses varies depending on the type of license and county selected.</p>
+
+<p>You may notice that there is a greater variety of license types represented in Cook County compared with the other counties. The heatmap provides an opportunity to investigate these differences more closely and identify which license types and counties account for the records in the dataset. For example, readers may find that certain license types, such as real estate, have a larger representation of expired records compared with other types of licenses.</p>
+
+<p>To better understand different patterns, we will take a closer look at the individual components of the dataset, beginning with the distribution of license statuses, license types, and records across counties. This provides a broader perspective on how professional licensing records are represented across the five counties and highlights differences in the types of licenses and recorded statuses found in each county.</p>
+
+<h2 id="understanding-the-distribution-of-license-records">Understanding the Distribution of License Records</h2>
+<h3 id="distribution-by-license-status">Distribution by License Status</h3>
+
+<vegachart schema-url="/assets/json /dist_statuses.json" style="width: 100%"></vegachart>
+
+<p>Active licenses account for the largest proportion of records in the dataaset from 2015 to 2025. In comparison, expired, cancelled, and inactive licenses make up considerably smaller proportions.</p>
+
+<h3 id="distribution-by-license-type">Distribution by License Type</h3>
+
 <vegachart schema-url="/assets/json/dist_types.json" style="width: 100%"></vegachart>
 
-<h3 id="subtitle-2">Subtitle</h3>
+<p>We can see Detective Board licenses stand out as having a larger representation than the other license types. The remaining license types have relatively smaller proportions in comparison.</p>
+
+<h3 id="distribution-across-counties">Distribution Across Counties</h3>
+
 <vegachart schema-url="/assets/json/dist_counties.json" style="width: 100%"></vegachart>
 
-<h2 id="timely-data-changes-over-time">Timely Data (changes over time)</h2>
+<p>The county distribution shows a noticeable difference in the number of licensing records across the five counties. Cook County accounts for substantially more records than DuPage, Lake, Will, and Kane counties.</p>
+
+<h2 id="how-have-licensing-records-changed-over-time">How Have Licensing Records Changed Over Time?</h2>
+
 <vegachart schema-url="/assets/json/licenses_line_chart.json" style="width: 100%"></vegachart>
 
-<h3 id="subtitle-interative-line-chart-for-statuses--counties">Subtitle (Interative Line Chart for Statuses &amp; Counties)</h3>
+<p>Looking at the distribution of licensing records by original issue year, we can observe fluctuations throughout the period from 2015 to 2025, with a particularly noticeable increase between 2023 and 2024. To better understand this pattern, we can examine how the trends differ across license statuses and counties.</p>
+
+<h3 id="trends-by-license-status">Trends by License Status</h3>
 <vegachart schema-url="/assets/json/status_line_chart.json" style="width: 100%"></vegachart>
+
+<p>When looking at the trends by license status, active licenses show a gradual increase over the years, followed by a much sharper rise between 2023 and 2024. In contrast, the number of records associated with expired, cancelled, and inactive statuses generally follows a more gradual downward trend. This suggests that the increase in overall licensing records during this period is largely reflected in the growth of records with an active status.</p>
+
+<h3 id="trends-by-county">Trends by County</h3>
 
 <vegachart schema-url="/assets/json/county_line_chart.json" style="width: 100%"></vegachart>
 
-<h2 id="extra-contextual-information-that-our-main-dataset-does-not-contain-this-being-demographic-info-on-counties--wages">Extra Contextual Information that our main dataset does not contain (this being demographic info on counties &amp; wages)</h2>
-<h3 id="subtitle-population-trends-by-illinois-county">Subtitle (Population Trends by Illinois County)</h3>
+<p>The county-level trends provide another perspective. Cook County’s pattern closely resembles the overall trend in licensing records, which may be expected given its substantially larger share of records in the dataset. An interesting observation, however, is that the other four counties also show an increase between 2018 and 2019. This is consistent with the increase observed in the overall distribution during the same period, suggesting that the pattern was not limited only to Cook County.</p>
+
+<h2 id="looking-beyond-licensing-records">Looking Beyond Licensing Records</h2>
+
+<h3 id="population-trends-by-illinois-counties">Population Trends by Illinois Counties</h3>
+
 <vegachart schema-url="/assets/json/population_county_chart.json" style="width: 100%"></vegachart>
 
-<h4 id="sub-subtitle-gender-population-dist-across-counties">Sub-Subtitle (Gender Population Dist. Across Counties)</h4>
+<p>Looking at population trends across the five counties, one of the most noticeable differences is the gap between Cook County and the other counties. Cook County has a population of over 5 million, while DuPage, Lake, Will, and Kane counties each have populations below 1 million. Compared with Cook County, the other four counties have relatively similar population sizes.</p>
+
+<p>Over the 10 years, population levels also show some different kinds of fluctuations across the counties. This provides additional context for understanding the five counties represented in the licensing dataset, particularly when considering how differently sized populations may be represented in the distribution of licensing records.</p>
+
+<h3 id="gender-distribution-across-counties">Gender Distribution Across Counties</h3>
+
 <vegachart schema-url="/assets/json/demographics_county_chart.json" style="width: 100%"></vegachart>
 
-<h3 id="subtitle-average-weekly-wages-over-time-in-illinois">Subtitle (Average Weekly Wages Over Time in Illinois)</h3>
+<p>The demographic comparison provides another perspective on the population differences across the five counties. By separating population estimates into male and female cateogires, the chart makes the gap between Cook County and the other counties even more noticeable. Cook County has considerably larger populations in both categories, while the distributions across DuPage, Lake, Will, and Kane counties are relatively closer in size. Beyond highlighting these population differences, the visualization also provides additional demographic context for the counties included in this analysis.</p>
+
+<h3 id="average-weekly-wages-across-illinois-counties">Average Weekly Wages Across Illinois Counties</h3>
+
 <vegachart schema-url="/assets/json/wages_county_chart.json" style="width: 100%"></vegachart>
 
-<h2 id="central-interactive-dashboard---placeholder-title">Central Interactive Dashboard - Placeholder Title</h2>
+<p>The comparison of average weekly wages across the five counties reveals another interesting pattern. Despite having a substantially larger population and a higher number of licensing records, Cook County has average weekly wages that are quite comparable to those of DuPage and Lake counties, with Lake County showwing the highest average among the five counties. This raises questions about how wages may differ across occupations supported by license types represented in the licensing dataset. Further investigation into occupation-specific wages could help determine whether differences in wage levels are associated with the patterns observed in the central dashboard. Other factors, such as differences in occupational demand and employment opportunities may also contribute to these patterns.</p>
 
-<vegachart schema-url="/assets/json/licensing_dashboard.json" style="width: 100%"></vegachart>
+<h2 id="data-sources-and-methology">Data Sources and Methology</h2>
+
+<h2 id="data-sources-and-methodology">Data Sources and Methodology</h2>
+
+<h3 id="primary-dataset-professional-licensing">Primary Dataset: Professional Licensing</h3>
+
+<p>For this project, I selected the <em>Professional Licensing</em> dataset provided by the Illinois Department of Financial and Professional Regulation (IDFPR) through the <a href="https://data.illinois.gov/Business-and-Workforce/Professional-Licensing/pzzh-kp68/about_data">State of Illinois Open Data Portal</a>. The dataset contains professional licensing records with information such as license types, license numbers, license statuses, and associated geographic locations.</p>
+
+<p>To make the analysis more focused and relevant to Illinois licenses. I also limited the analysis to records with original issue years between 2015 and 2025 to examine patterns across a more recent historical period. Additionally, I focused on the five counties with the highest number of records: Cook, DuPage, Lake, Will, and Kane.</p>
+
+<p>The dataset includes several license types and statuses. To make the visualizations easier to interpret, I focused on selected license categories and grouped the records by license type, county, and recorded status. This approach helps highlight differences across the categories while making the visualizations more accessible to readers.</p>
+
+<p>The original dataset is distributed under the Open Data Commons Open Database License (ODbL) 1.0. This license permits users to share and modify the database, provided that they give appropriate attribution and comply with its share-alike requirements. For additional information, refer to the dataset’s licensing terms on the <a href="https://data.illinois.gov/Business-and-Workforce/Professional-Licensing/pzzh-kp68/about_data">State of Illinois Open Data Portal</a>.</p>
+
+<h3 id="contextual-datasets">Contextual Datasets</h3>
+
+<p>In addition to the primary licensing dataset, I incorporated population and occupational employment and wage data to provide additional context for the patterns observed in the visualizations.</p>
+
+<p><strong>1. Illinois County Population — U.S. Census Bureau</strong></p>
+
+<p>Source: <a href="https://data.census.gov/table/ACSDP1Y2025.DP05?q=illinois+counties+population">American Community Survey (ACS) — Demographic and Housing Estimates</a></p>
+
+<p>County population estimates provide additional context for understanding the geographic distribution of professional licensing records. Comparing population sizes across the five selected counties helps illustrate how differences in county population may relate to the number of licensing records represented in the dataset. For example, Cook County has a substantially larger population than the other four counties, which provides useful context when examining its higher number of licensing records.</p>
+
+<p>Population and demographic estimates also offer a broader perspective on the characteristics of the counties included in the analysis.</p>
+
+<ol>
+  <li>Quarterly Census of Employment and Wages (QCEW) - U.S. Bureau of Labor Statistics (link: https://www.bls.gov/web/cewqtr.supp.toc.htm)
+    <ul>
+      <li><strong>The Quarterly Census of Employment and Wages (QCEW) provides county-level employment and wage information across different industries. This dataset could provide additional context for the geographic distribution of professional license records by allowing comparisons of employment levels across the five Illinois counties selected for the dashboard. These comparisons could help identify broader economic differences among the counties and explore whether there are any connections to the patterns observed in the central dashboard.</strong></li>
+    </ul>
+  </li>
+</ol>
+
+<h3 id="limitations-and-considerations">Limitations and Considerations</h3>
+
+<p>The licensing dataset represents professional licensing records and should not be interpreted as a direct count of unique individuals or currently employed professionals. A record’s original issue year also does not necessarily indicate when a person renewed their license, changed its status, or began working in a particular occupation.</p>
+
+<p>Additionally, the population and wage datasets provide broader county-level context rather than information specific to licensed professionals. Consequently, comparisons between licensing records, population estimates, and wages should be interpreted as exploratory rather than evidence of a direct relationship.
+[Describe the primary licensing dataset, contextual datasets, filtering decisions, and important limitations.]</p>
+
+<p>[Explain the two resources below]</p>
 
 <!-- these are written in a combo of html and liquid -->
 
 <div class="left">
-<a class="m-1 btn btn-outline-primary btn-2 " href="https://raw.githubusercontent.com/UIUC-iSchool-DataViz/is445_data/main/bfro_reports_fall2022.csv">
+<a class="m-1 btn btn-outline-primary btn-2 " href="https://raw.githubusercontent.com/mayabernstein/mayabernstein.github.io/refs/heads/main/final_project/data_files/professional_licensing_filtered_updated.csv">
   The Data
 </a>
 </div>
 
 <div class="right">
-<a class="m-1 btn btn-outline-primary btn-2 " href="https://github.com/mayabernstein/mayabernstein.github.io/blob/main/python_notebooks/hw_5_jekyll_webpage.ipynb">
+<a class="m-1 btn btn-outline-primary btn-2 " href="https://github.com/mayabernstein/mayabernstein.github.io/tree/main/final_project">
   The Analysis
 </a> 
 </div>
