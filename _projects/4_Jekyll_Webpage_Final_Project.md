@@ -116,7 +116,7 @@ County population estimates provide additional context for understanding the geo
 
 Population and demographic estimates also offer a broader perspective on the characteristics of the counties included in the analysis.
 
-2. **Quarterly Census of Employment and Wages (QCEW) - U.S. Bureau of Labor Statistics (link: https://www.bls.gov/web/cewqtr.supp.toc.htm)**
+**2. Quarterly Census of Employment and Wages (QCEW) - U.S. Bureau of Labor Statistics (link: https://www.bls.gov/web/cewqtr.supp.toc.htm)**
 - The Quarterly Census of Employment and Wages (QCEW) provides county-level employment and wage information across different industries. This dataset could provide additional context for the geographic distribution of professional license records by allowing comparisons of employment levels across the five Illinois counties selected for the dashboard. These comparisons could help identify broader economic differences among the counties and explore whether there are any connections to the patterns observed in the central dashboard.
 
 ### Limitations and Considerations
