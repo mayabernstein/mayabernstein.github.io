@@ -2,7 +2,7 @@
 name: IS445 Final Project
 author: Maya Bernstein
 tools: [Python, Altair, vega-lite]
-image: assets/json/licensing_dashboard.json
+image: assets/pngs/licenses_line_chart.png
 description: This webpage explores Illinois professional licensing records through interactive data visualizations, examining how records are distributed across counties, license types, and statuses. Additional population and wage data provide context for understanding differences across Illinois counties. 
 custom_js:
   - vega.min
