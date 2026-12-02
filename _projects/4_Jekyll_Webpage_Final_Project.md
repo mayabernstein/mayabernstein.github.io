@@ -11,6 +11,7 @@ custom_js:
   - justcharts
 ---
 # **A Closer Look at Professional Licensing Across Illinois**
+*By: Maya Bernstein*
 
 Professional licensing plays an important role in protecting the public by establishing qualifications that individuals must meet before practicing certain occupations. These requirements help ensure that licensed professionals have obtained and demonstrated the necessary knowledge and qualifications that it takes to perform their professional responsibilities. By regulating who is authorized to practice, licensing helps maintain professional standards and reduce potential risks to the general public. 
 
